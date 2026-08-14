@@ -1,6 +1,6 @@
 # ocipack
 
-[![Go Reference](https://pkg.go.dev/badge/codeberg.org/fhuebner/ocipack.svg)](https://pkg.go.dev/codeberg.org/fhuebner/ocipack)
+[![Go Reference](https://pkg.go.dev/badge/github.com/nothub/ocipack.svg)](https://pkg.go.dev/github.com/nothub/ocipack)
 
 Zero-dependency Go library for packaging static binaries in minimal OCI image tarballs (OCI Image Spec 1.0).  
 Automatically adds ca-certs and tmp dir, even tzdata if you want.
@@ -18,7 +18,7 @@ Ideal for:
 Add as a [Go tool](https://tip.golang.org/doc/go1.24#tools) dependency:
 
 ```sh
-go get -tool codeberg.org/fhuebner/ocipack/cmd/ocipack
+go get -tool github.com/nothub/ocipack/cmd/ocipack
 ```
 
 Turn static binary into oci image:
@@ -52,7 +52,7 @@ usage: ocipack [flags] <binary> <output>
 ## Library
 
 ```go
-import "codeberg.org/fhuebner/ocipack"
+import "github.com/nothub/ocipack"
 
 ...
 

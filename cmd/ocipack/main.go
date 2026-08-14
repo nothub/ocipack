@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"codeberg.org/fhuebner/ocipack"
+	"github.com/nothub/ocipack"
 )
 
 type multiFlag []string
